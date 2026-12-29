@@ -52,7 +52,7 @@ namespace Amazon.AwsToolkit.Telemetry.Events.Tests.Core
                 { (ulong) 123_456, "123456" },
                 { (float) 1_234.56, "1234.56" },
                 { (float) 1.234_5, "1.2345" },
-                { (decimal) 123_456.789_012, "123456.789012" },
+                { 123_456.789_012m, "123456.789012" },
             };
         }
 
